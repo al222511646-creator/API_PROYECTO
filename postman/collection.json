@@ -1,0 +1,131 @@
+{
+  "info": {
+    "_postman_id": "3de833b0-eac7-49a0-b38e-f7acb1b4ec57",
+    "name": "apidog",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58904542",
+    "_collection_link": "https://go.postman.co/collection/58904542-3de833b0-eac7-49a0-b38e-f7acb1b4ec57?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.thedogapi.com/v1/images/search",
+          "protocol": "https",
+          "host": [
+            "api",
+            "thedogapi",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "images",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://api.thedogapi.com/v1/images/search",
+          "protocol": "https",
+          "host": [
+            "api",
+            "thedogapi",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "images",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://api.thedogapi.com/v1/images/search",
+          "protocol": "https",
+          "host": [
+            "api",
+            "thedogapi",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "images",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "put",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://api.thedogapi.com/v1/images/search",
+          "protocol": "https",
+          "host": [
+            "api",
+            "thedogapi",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "images",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://api.thedogapi.com/v1/images/search",
+          "protocol": "https",
+          "host": [
+            "api",
+            "thedogapi",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "images",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "apikey",
+    "apikey": [
+      {
+        "key": "key",
+        "value": "live_yeeTYayjOUxtpgzMNl8jInIWnNe9BLkYeBNwqLKa5NAeVqfpIAJ3Yro7vfIGrtT1",
+        "type": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+
+@charset "UTF-8";
+
+/* GRILLA DE TARJETAS */
+.animal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+/* TARJETA */
+.animal-card {
+    background: #fff;
+    border: 1px solid var(--hogar-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.animal-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.animal-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.animal-title {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.badge {
+    background: #efeee8;
+    color: var(--hogar-green);
+    font-weight: 600;
+    font-size: 10px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    align-self: flex-start;
+}
+
+.animal-location {
+    color: var(--hogar-text-muted);
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.animal-description {
+    font-size: 13px;
+    color: var(--hogar-text-muted);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* ACCIONES DE LA TARJETA */
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.card-actions button {
+    flex: 1;
+    min-width: 75px;
+}
+
+.btn-sm:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    background-color: #e5e2da !important;
+    color: #777970 !important;
+    border-color: #e5e2da !important;
+}
+
+/* MODAL DE DETALLES */
+#modalDetalles .modal-content {
+    max-width: 550px;
+}
+
+#modalDetalles .modal-body img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}

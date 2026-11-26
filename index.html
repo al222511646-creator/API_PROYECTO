@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogar · Adopción de animales</title>
+
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/crud.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="navbar-brand" href="index.html">hogar<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="index.html" class="btn-outline">Inicio</a>
+                <a href="favoritos.html" class="btn-outline-danger">Mis Favoritos</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="header-actions">
+            <h1>Encuentra a tu compañero</h1>
+            <button class="btn-primary" id="btnNuevoAnimal">
+                + Añadir Perfil
+            </button>
+        </div>
+
+        <div id="resultado" class="animal-grid"></div>
+    </main>
+
+    <div class="modal-overlay" id="modalAnimal">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2 id="modalLabel">Añadir Nuevo Perfil</h2>
+                <button class="close-modal" id="btnCerrarModal">&times;</button>
+            </div>
+
+            <form id="formAnimal">
+                <div class="modal-body">
+
+                    <input type="hidden" id="animalId">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="especie">Especie *</label>
+                        <select id="especie" required>
+                            <option value="Perro">Perro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Conejo">Conejo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edad">Edad</label>
+                        <input type="text" id="edad" placeholder="Ej. 2 años">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ubicacion">Ubicación</label>
+                        <input type="text" id="ubicacion" placeholder="Ej. Madrid">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foto">URL de la foto</label>
+                        <input type="url" id="foto" placeholder="https://...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">Descripción</label>
+                        <textarea id="descripcion" rows="3"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary" id="btnCancelarModal">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="btn-primary" id="btnGuardar">
+                        Guardar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="JS/app.js"></script>
+</body>
+</html>
